@@ -63,6 +63,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2301-match-substring-after-replacement) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -385,6 +386,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2747-count-zero-request-servers](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2747-count-zero-request-servers) |
@@ -609,6 +611,7 @@
 | [1688-count-of-matches-in-tournament](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1688-count-of-matches-in-tournament) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3498-reverse-degree-of-a-string) |
