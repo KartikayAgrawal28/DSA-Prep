@@ -56,6 +56,7 @@
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1872-stone-game-viii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -277,6 +278,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2396-strictly-palindromic-number) |
@@ -526,6 +528,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2243-calculate-digit-sum-of-a-string) |
