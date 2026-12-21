@@ -538,6 +538,7 @@
 | [2213-longest-substring-of-one-repeating-character](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2301-match-substring-after-replacement) |
+| [2390-removing-stars-from-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -633,6 +634,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2295-replace-elements-in-an-array) |
+| [2390-removing-stars-from-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3498-reverse-degree-of-a-string) |
@@ -688,6 +690,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2104-sum-of-subarray-ranges) |
+| [2390-removing-stars-from-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
