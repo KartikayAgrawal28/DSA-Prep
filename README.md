@@ -185,6 +185,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1140-stone-game-ii) |
@@ -309,6 +310,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1096-brace-expansion-ii) |
 | [1267-count-servers-that-communicate](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1267-count-servers-that-communicate) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -434,6 +436,7 @@
 | [0342-power-of-four](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1386-cinema-seat-allocation) |
 | [1720-decode-xored-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1720-decode-xored-array) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -484,6 +487,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
