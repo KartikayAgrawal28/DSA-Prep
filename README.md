@@ -114,6 +114,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -425,6 +426,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -481,6 +483,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3886-sum-of-sortable-integers) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/4056-number-of-intersecting-interval-pairs-i) |
@@ -646,6 +649,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Enumeration
 |  |
