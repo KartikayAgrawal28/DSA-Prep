@@ -133,6 +133,7 @@
 | [0115-distinct-subsequences](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0392-is-subsequence) |
 | [0518-coin-change-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0518-coin-change-ii) |
 | [0678-valid-parenthesis-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0877-stone-game) |
@@ -280,6 +281,7 @@
 | [0287-find-the-duplicate-number](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0541-reverse-string-ii) |
 | [0633-sum-of-square-numbers](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0680-valid-palindrome-ii) |
@@ -528,6 +530,7 @@
 | [0344-reverse-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0541-reverse-string-ii) |
 | [0678-valid-parenthesis-string](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0680-valid-palindrome-ii) |
