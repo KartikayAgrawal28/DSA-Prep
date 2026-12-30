@@ -202,6 +202,7 @@
 | [1927-sum-game](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2029-stone-game-ix) |
+| [2235-add-two-integers](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2396-strictly-palindromic-number) |
 | [2409-count-days-spent-together](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2409-count-days-spent-together) |
 | [2928-distribute-candies-among-children-i](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/2928-distribute-candies-among-children-i) |
