@@ -244,6 +244,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0704-binary-search) |
@@ -883,4 +884,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/KartikayAgrawal28/LeetcodeSolve/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
